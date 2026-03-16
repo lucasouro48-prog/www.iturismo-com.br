@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Passeios em Natal RN | iTurismo</title>
+
+<meta name="description" content="Passeios em Natal RN, Pipa, Genipabu e Maracajaú com reservas rápidas.">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:white;
+color:#222;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:flex-end;
+align-items:center;
+padding:20px 8%;
+background:white;
+position:fixed;
+width:100%;
+top:0;
+z-index:999;
+border-bottom:1px solid #eee;
+}
+
+nav{
+display:flex;
+gap:30px;
+}
+
+nav a{
+text-decoration:none;
+color:#222222;
+font-weight:500;
+}
+
+nav a:hover{
+color:#000000;
+}
+
+.menu-mobile{
+display:none;
+font-size:28px;
+cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+height:90vh;
+background:linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.55)),url("https://www.viajali.com.br/wp-content/uploads/2022/02/rio-do-fogo-00.png");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+padding:0 8%;
+margin-top:70px;
+}
+
+.hero-content{
+display:flex;
+align-items:center;
+gap:40px;
+max-width:900px;
+}
+
+.hero-logo img{
+height:140px;
+}
+
+.hero-text h1{
+font-size:42px;
+color:#2f9e44;
+margin-bottom:10px;
+}
+
+.hero-text p{
+color:white;
+margin-bottom:25px;
+}
+
+.btn-main{
+background:#2f9e44;
+padding:14px 28px;
+border-radius:6px;
+color:white;
+text-decoration:none;
+font-weight:500;
+}
+
+/* GANCHOS */
+
+.ganchos{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+padding:80px 8%;
+background:#f7f7f7;
+}
+
+.gancho{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,0.05);
+}
+
+.gancho h3{
+color:#2f9e44;
+margin-bottom:10px;
+}
+
+/* PASSEIOS */
+
+.passeios{
+padding:80px 8%;
+text-align:center;
+}
+
+.passeios h2{
+color:#2f9e44;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 5px 20px rgba(0,0,0,0.06);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.card-content{
+padding:20px;
+}
+
+.card-content h3{
+color:#222;
+}
+
+/* AVALIAÇÕES */
+
+.avaliacoes{
+padding:80px 8%;
+text-align:center;
+background:#f7f7f7;
+}
+
+.avaliacoes h2{
+color:#2f9e44;
+}
+
+.review-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.review{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,0.05);
+}
+
+/* MAPA */
+
+.mapa{
+padding:80px 8%;
+text-align:center;
+}
+
+.mapa h2{
+margin-bottom:30px;
+color:#2f9e44;
+}
+
+.mapa-container{
+width:100%;
+height:400px;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 5px 20px rgba(0,0,0,0.05);
+}
+
+.mapa-container iframe{
+width:100%;
+height:100%;
+border:0;
+}
+
+/* FOOTER */
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:40px;
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+position:fixed;
+right:20px;
+bottom:20px;
+background:#25d366;
+color:white;
+padding:14px 18px;
+border-radius:50px;
+text-decoration:none;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+nav{
+display:none;
+flex-direction:column;
+position:absolute;
+top:70px;
+right:0;
+background:white;
+width:200px;
+padding:20px;
+border:1px solid #eee;
+}
+
+.menu-mobile{
+display:block;
+}
+
+.hero-content{
+flex-direction:column;
+text-align:center;
+}
+
+.hero-logo img{
+height:100px;
+}
+
+.hero-text h1{
+font-size:32px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<nav id="menu">
+<a href="index.html">Home</a>
+<a href="pipa.html">pipa</a>
+<a href="maracajau.html">maracajau</a>
+<a href="gostoso.html">S.gostoso</a>
+<a href="genipabu.html">genipabu</a>
+</nav>
+
+<div class="menu-mobile" onclick="toggleMenu()">☰</div>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<div class="hero-logo">
+<img src="WhatsApp Image 2026-03-10 at 07.24.50.jpeg">
+</div>
+
+<div class="hero-text">
+
+<h1>Descubra os melhores passeios em Natal</h1>
+
+<p>Explore dunas, lagoas e praias paradisíacas com experiências inesquecíveis.</p>
+
+<a class="btn-main" href="https://wa.me/558498668090">
+Reservar passeio
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="ganchos">
+
+<div class="gancho">
+<h3>Passeios Selecionados</h3>
+<p>Os destinos mais incríveis do litoral.</p>
+</div>
+
+<div class="gancho">
+<h3>Reserva Rápida</h3>
+<p>Reserve seu passeio em poucos minutos.</p>
+</div>
+
+<div class="gancho">
+<h3>Experiência Local</h3>
+<p>Conheça Natal com quem entende da região.</p>
+</div>
+
+</section>
+
+<section class="passeios" id="passeios">
+
+<h2>Passeios Imperdíveis</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://a.cdn-hotels.com/gdcs/production189/d52/2fafda37-4418-4e68-ad6e-1df0c979de7a.jpg">
+<div class="card-content">
+<h3>Pipa</h3>
+</div>
+</div>
+
+<div class="card">
+<img src="https://natalpraias.com.br/wp-content/uploads/2017/11/Genipabu-1.jpg">
+<div class="card-content">
+<h3>Genipabu</h3>
+</div>
+</div>
+
+<div class="card">
+<img src="https://th.bing.com/th/id/R.f73eeb032e027fba7639b7151cb17752?rik=x0drR0S8b9HtOg&pid=ImgRaw&r=0">
+<div class="card-content">
+<h3>Maracajaú</h3>
+</div>
+</div>
+
+<div class="card">
+<img src="https://tse2.mm.bing.net/th/id/OIP.a-P1_IvqKQdKazFObyoxYQHaE8?rs=1&pid=ImgDetMain&o=7&rm=3">
+<div class="card-content">
+<h3>São Miguel do Gostoso</h3>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="avaliacoes" id="avaliacoes">
+
+<h2>O que nossos clientes dizem</h2>
+
+<div class="review-grid">
+
+<div class="review">⭐⭐⭐⭐⭐ Passeio incrível em Genipabu!</div>
+
+<div class="review">⭐⭐⭐⭐⭐ Atendimento excelente.</div>
+
+<div class="review">⭐⭐⭐⭐⭐ Experiência maravilhosa em Pipa.</div>
+
+</div>
+
+</section>
+
+<section class="mapa" id="mapa">
+
+<h2>Estamos em Natal RN</h2>
+
+<div class="mapa-container">
+
+<iframe src="https://www.google.com/maps?q=Natal,RN&output=embed"></iframe>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>iTurismo</p>
+<p>📍 Natal RN</p>
+<p>📱 +55 84 9866-8090</p>
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/558498668090">
+WhatsApp
+</a>
+
+<script>
+
+function toggleMenu(){
+
+let menu=document.getElementById("menu");
+
+if(menu.style.display==="flex"){
+menu.style.display="none";
+}else{
+menu.style.display="flex";
+}
+
+}
+
+</script>
+
+</body>
+</html>
